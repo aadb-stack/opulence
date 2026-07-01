@@ -1,0 +1,9 @@
+export { Hero } from './Hero';
+export { Services } from './Services';
+export { Process } from './Process';
+export { Portfolio } from './Portfolio';
+export { WhyUs } from './WhyUs';
+export { Pricing } from './Pricing';
+export { Testimonials } from './Testimonials';
+export { Faq } from './Faq';
+export { Contact } from './Contact';
